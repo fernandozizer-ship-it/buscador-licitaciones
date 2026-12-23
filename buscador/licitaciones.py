@@ -1099,5 +1099,27 @@ def main():
     guardar_json(RUTA_ESTADO, estado)
 
 
+def mantener_despierta(activar):
+    """En Windows, pide que la PC no se suspenda mientras corre el buscador.
+
+    Si la laptop se duerme a media búsqueda, GitHub corta la ejecución con
+    "The self-hosted runner lost communication with the server".
+    No evita que se apague o se suspenda al cerrar la tapa.
+    """
+    if os.name != "nt":
+        return
+    try:
+        import ctypes
+        ES_CONTINUOUS, ES_SYSTEM_REQUIRED = 0x80000000, 0x00000001
+        bandera = ES_CONTINUOUS | (ES_SYSTEM_REQUIRED if activar else 0)
+        ctypes.windll.kernel32.SetThreadExecutionState(bandera)
+    except Exception as e:  # noqa: BLE001
+        print("No se pudo evitar la suspensión de la PC:", e)
+
+
 if __name__ == "__main__":
-    main()
+    mantener_despierta(True)
+    try:
+        main()
+    finally:
+        mantener_despierta(False)
