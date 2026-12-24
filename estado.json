@@ -1,7 +1,7 @@
 {
   "fallas_seguidas": 0,
   "ultimo_error": "2026-11-15T19:47-05:00 La API del OECE no respondió (HTTPSConnectionPool(host='contratacionesabiertas.osce.gob.pe', port=443): Max retries exceeded with url: /api/v1/releasesAfter?format=json&order=desc (Caused by NameResolutionError(\"HTTPSConnection(host='contratacionesabiertas.osce.gob.pe', port=443)) en https://contratacionesabiertas.oece.gob.pe/api/v1/releasesAfter?format=json&order=desc",
-  "ultima_ejecucion_ok": "2026-12-23T19:52-05:00",
+  "ultima_ejecucion_ok": "2026-12-24T04:35-05:00",
   "ultimo_resumen": "0 nuevos, 0 prioritarias",
   "fuentes_avisos_vistas": [
     "ANIN - gob.pe",
@@ -416,6 +416,7 @@
     "aviso-77f29f7482693634",
     "aviso-78c5c86089a2d431",
     "aviso-78ebd4f87e0ff839",
+    "aviso-78ff6b10fd40b2d6",
     "aviso-792ccd8e38799f29",
     "aviso-7a0a38e9db3c6dd9",
     "aviso-7a48fff342bb73b4",
@@ -763,6 +764,7 @@
     "aviso-eebd99e8e0a10191",
     "aviso-eecf7f293bc33dde",
     "aviso-ef51ba91a4221119",
+    "aviso-f06c19aface0bafd",
     "aviso-f0786969c9e36038",
     "aviso-f0d3121ce296e8c9",
     "aviso-f0e1619c29345371",
